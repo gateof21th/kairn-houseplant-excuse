@@ -15,4 +15,4 @@ python3 -P -s main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes the single sentence (128 characters, within the 1–200 character gate) to `/output/entry.txt`.
+`main.py` writes the single sentence (128 characters, within the 1–200 character gate) to `/output/entry.txt`. Before writing, it self-checks the gate: 1–200 characters, ending in a full stop, with no earlier sentence-ending punctuation.
